@@ -1,0 +1,42 @@
+{
+  "file": "Article2.pdf",
+  "model": "qwen2.5:14b (open source, local via Ollama)",
+  "seconds": 257,
+  "abbreviations": [
+    {
+      "abbreviation": "CAPM",
+      "full_term": "capital asset pricing model",
+      "position": 40589
+    },
+    {
+      "abbreviation": "CBOE",
+      "full_term": "Chicago Board Options Exchange",
+      "position": 73857
+    },
+    {
+      "abbreviation": "CRSP",
+      "full_term": "Center for Research in Security Prices",
+      "position": 22390
+    },
+    {
+      "abbreviation": "IPO",
+      "full_term": "initial public offering",
+      "position": 9236
+    },
+    {
+      "abbreviation": "IRS",
+      "full_term": "Internal Revenue Service",
+      "position": 9436
+    },
+    {
+      "abbreviation": "LIBOR",
+      "full_term": "London Interbank offer rate",
+      "position": 62730
+    },
+    {
+      "abbreviation": "SEC",
+      "full_term": "Securities and Exchange Commission",
+      "position": 18554
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+.streamlit/secrets.toml
+# Course materials and copyrighted articles stay out of the public repo
+articles/
+articles.zip
+Project 2.docx
+report/
+.DS_Store

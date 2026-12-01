@@ -1,0 +1,45 @@
+{
+  "_note": "Hand-built reference: every abbreviation each article defines in the text (reference lists excluded). Built by scanning all parentheses and 'i.e.' forms and checking each in context, then adding TMT (defined in running text, found in review).",
+  "Article1": {
+    "CAS": "Chinese Academy of Science",
+    "CPTEj": "combinative power of IPC4 j",
+    "ERGM": "exponential random graph model",
+    "GP": "geographic proximity",
+    "HHI": "Herfindahl–Hirschman Index",
+    "IPC": "International Patent Classification",
+    "IPC4": "4-digit IPC",
+    "MCMCML": "Markov Chain Monte Carlo Maximum Likelihood",
+    "NSFC": "National Natural Science Foundation of China",
+    "PRI": "public research institution",
+    "R&D C": "research and development collaboration",
+    "RS": "research strength",
+    "S&T": "science and technology",
+    "SH": "structural holes",
+    "SIPO": "State Intellectual Property Office",
+    "TDi": "technological diversity of organization i",
+    "TUi": "technological uniqueness of organization i",
+    "UTEj": "uniqueness of IPC j",
+    "WDC": "weighted degree centrality",
+    "AO": "age of organization"
+  },
+  "Article2": {
+    "CAPM": "capital asset pricing model",
+    "CBOE": "Chicago Board Options Exchange",
+    "CRSP": "Center for Research in Security Prices",
+    "IPO": "initial public offering",
+    "IRS": "Internal Revenue Service",
+    "LIBOR": "London Interbank offer rate",
+    "SEC": "Securities and Exchange Commission"
+  },
+  "Article3": {
+    "ARCH": "autoregressive conditional heteroskedasticity",
+    "GLS": "generalised least squares",
+    "LM": "Lagrange multiplier",
+    "OLS": "ordinary least squares",
+    "PSE": "Pacific Stock Exchange",
+    "S.E.E.": "standard error of the estimate",
+    "TP": "term premium",
+    "VAR": "vector autoregression",
+    "TMT": "telecommunications, media, and technology"
+  }
+}

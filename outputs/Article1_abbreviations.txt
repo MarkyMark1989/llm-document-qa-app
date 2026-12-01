@@ -1,0 +1,20 @@
+•	AO: age of organization
+•	CAS: Chinese Academy of Science
+•	CPTEj: combinative power of IPC4
+•	ERGM: exponential random graph model
+•	GP: geographic proximity
+•	HHI: Herfindahl–Hirschman Index
+•	IPC: International Patent Classification
+•	IPC4: 4-digit IPC
+•	MCMCML: Markov Chain Monte Carlo Maximum Likelihood
+•	NSFC: National Natural Science Foundation of China
+•	PRI: public research institution
+•	R&D C: research and development collaboration
+•	RS: research strength
+•	S&T: science and technology
+•	SH: structural holes
+•	SIPO: China’s State Intellectual Property Office
+•	TDi: technological diversity of organization i
+•	TUi: technological uniqueness of organization i
+•	UTEj: uniqueness of IPC j
+•	WDC: weighted degree centrality

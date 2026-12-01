@@ -1,0 +1,107 @@
+{
+  "file": "Article1.pdf",
+  "model": "qwen2.5:14b (open source, local via Ollama)",
+  "seconds": 302,
+  "abbreviations": [
+    {
+      "abbreviation": "AO",
+      "full_term": "age of organization",
+      "position": 36561
+    },
+    {
+      "abbreviation": "CAS",
+      "full_term": "Chinese Academy of Science",
+      "position": 22116
+    },
+    {
+      "abbreviation": "CPTEj",
+      "full_term": "combinative power of IPC4",
+      "position": 33814
+    },
+    {
+      "abbreviation": "ERGM",
+      "full_term": "exponential random graph model",
+      "position": 6028
+    },
+    {
+      "abbreviation": "GP",
+      "full_term": "geographic proximity",
+      "position": 37241
+    },
+    {
+      "abbreviation": "HHI",
+      "full_term": "Herfindahl–Hirschman Index",
+      "position": 30125
+    },
+    {
+      "abbreviation": "IPC",
+      "full_term": "International Patent Classification",
+      "position": 11839
+    },
+    {
+      "abbreviation": "IPC4",
+      "full_term": "4-digit IPC",
+      "position": 29698
+    },
+    {
+      "abbreviation": "MCMCML",
+      "full_term": "Markov Chain Monte Carlo Maximum Likelihood",
+      "position": 41748
+    },
+    {
+      "abbreviation": "NSFC",
+      "full_term": "National Natural Science Foundation of China",
+      "position": 64916
+    },
+    {
+      "abbreviation": "PRI",
+      "full_term": "public research institution",
+      "position": 5561
+    },
+    {
+      "abbreviation": "R&D C",
+      "full_term": "research and development collaboration",
+      "position": 37748
+    },
+    {
+      "abbreviation": "RS",
+      "full_term": "research strength",
+      "position": 36918
+    },
+    {
+      "abbreviation": "S&T",
+      "full_term": "science and technology",
+      "position": 8533
+    },
+    {
+      "abbreviation": "SH",
+      "full_term": "structural holes",
+      "position": 33421
+    },
+    {
+      "abbreviation": "SIPO",
+      "full_term": "China’s State Intellectual Property Office",
+      "position": 27222
+    },
+    {
+      "abbreviation": "TDi",
+      "full_term": "technological diversity of organization i",
+      "position": 30987
+    },
+    {
+      "abbreviation": "TUi",
+      "full_term": "technological uniqueness of organization i",
+      "position": 32917
+    },
+    {
+      "abbreviation": "UTEj",
+      "full_term": "uniqueness of IPC j",
+      "position": 31631
+    },
+    {
+      "abbreviation": "WDC",
+      "full_term": "weighted degree centrality",
+      "position": 33394
+    }
+  ]
+}

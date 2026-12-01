@@ -1,0 +1,8 @@
+•	ARCH: autoregressive conditional heteroskedasticity
+•	GLS: generalised least squares estimator
+•	LM: Lagrange multiplier
+•	OLS: ordinary least squares
+•	PSE: Pacific Stock Exchange
+•	S.E.E.: standard error of the estimate
+•	TP: term premium
+•	VAR: vector autoregression

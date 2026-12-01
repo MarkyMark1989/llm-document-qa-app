@@ -1,0 +1,47 @@
+{
+  "file": "Article3.pdf",
+  "model": "qwen2.5:14b (open source, local via Ollama)",
+  "seconds": 170,
+  "abbreviations": [
+    {
+      "abbreviation": "ARCH",
+      "full_term": "autoregressive conditional heteroskedasticity",
+      "position": 14505
+    },
+    {
+      "abbreviation": "GLS",
+      "full_term": "generalised least squares estimator",
+      "position": 5262
+    },
+    {
+      "abbreviation": "LM",
+      "full_term": "Lagrange multiplier",
+      "position": 29681
+    },
+    {
+      "abbreviation": "OLS",
+      "full_term": "ordinary least squares",
+      "position": 12931
+    },
+    {
+      "abbreviation": "PSE",
+      "full_term": "Pacific Stock Exchange",
+      "position": 17649
+    },
+    {
+      "abbreviation": "S.E.E.",
+      "full_term": "standard error of the estimate",
+      "position": 28648
+    },
+    {
+      "abbreviation": "TP",
+      "full_term": "term premium",
+      "position": 14992
+    },
+    {
+      "abbreviation": "VAR",
+      "full_term": "vector autoregression",
+      "position": 6933
+    }
+  ]
+}
